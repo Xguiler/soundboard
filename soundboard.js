@@ -50,6 +50,7 @@ function atualizarHUD() {
 // LISTA DE SONS
 // ============================
 const sons = {
+  "!voceqeh": { url: "https://www.myinstants.com/media/sounds/voce-que-e-f.mp3", level: "suave" },
   "!aiqdlc": {
     "url": "https://www.myinstants.com/media/sounds/ai-que-delicia-mickey.mp3",
     "level": "suave"
