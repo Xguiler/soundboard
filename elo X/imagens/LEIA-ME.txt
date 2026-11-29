@@ -1,0 +1,1 @@
+Os PNGs transparentes estão no pacote ZIP fornecido no chat. Copie-os para esta pasta no GitHub para habilitar o carregamento das imagens pelo overlay.
